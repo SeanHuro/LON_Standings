@@ -111,7 +111,12 @@
       const pending = column.event.placeholder && !(column.event.results || []).length;
       return `<td class="race-cell status" title="${pending ? "Result pending" : "Did not start"}">${pending ? "—" : "DNS"}</td>`;
     }
-    if (result.status !== "finished") return `<td class="race-cell status" title="Did not finish">${result.status}</td>`;
+    if (result.status !== "finished") {
+      if (result.position && result.points > 0) {
+        return `<td class="race-cell status" title="${escapeHtml(column.race.name)} ${column.event.type}: classified P${result.position} (${escapeHtml(result.status)})">${result.position}</td>`;
+      }
+      return `<td class="race-cell status" title="Did not finish">${result.status}</td>`;
+    }
     const medal = result.position && result.position <= 3 ? ["gold", "silver", "bronze"][result.position - 1] : "";
     const label = result.position ? result.position : "—";
     return `<td class="race-cell ${medal}" title="${escapeHtml(column.race.name)} ${column.event.type}: P${label}">${label}</td>`;
