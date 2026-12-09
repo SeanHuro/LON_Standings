@@ -95,8 +95,8 @@
   }
 
   function inferPosition(result, type) {
-    if (result.status && result.status !== "finished") return null;
     if (Number.isInteger(result.position)) return result.position;
+    if (result.status && result.status !== "finished") return null;
     const place = (data.scoring[type] || []).indexOf(numericPoints(result.points));
     return place >= 0 ? place + 1 : null;
   }
