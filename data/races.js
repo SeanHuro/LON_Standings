@@ -8,7 +8,7 @@
 window.leagueData = {
   season: "F1 2026",
   leagueName: "LON Racing League",
-  lastUpdated: "Calendar loaded · results through Round 10",
+  lastUpdated: "Results through Round 13",
   scoring: {
     R: [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
     SR: [8, 7, 6, 5, 4, 3, 2, 1]
@@ -307,8 +307,48 @@ window.leagueData = {
       country: "gb",
       countryName: "Great Britain",
       events: [
-        { type: "SR", placeholder: true, results: [] },
-        { type: "R", placeholder: true, results: [] }
+        {
+          type: "SR",
+          results: [
+            { driver: "Senne", points: 5, status: "finished" },
+            { driver: "Niki", points: 7, status: "finished" },
+            { driver: "Brutus", points: 8, status: "finished" },
+            { driver: "Leeman", points: 0, status: "DNS" },
+            { driver: "Ace", points: 4, status: "finished" },
+            { driver: "Toethem", points: 3, status: "finished" },
+            { driver: "Glennos", points: 2, status: "finished" },
+            { driver: "Emmer", points: 6, status: "finished" },
+            { driver: "Cageman", points: 1, status: "finished" },
+            { driver: "Elmo", points: 0, status: "DNS" },
+            { driver: "Sunlit", points: 0, status: "DNS" },
+            { driver: "Drippy", points: 0, status: "DNS" },
+            { driver: "Seán", points: 0, status: "DNS" },
+            { driver: "Hoover", points: 0, status: "DNS" },
+            { driver: "Hocus", points: 0, status: "DNS" },
+            { driver: "Psycho", points: 0, status: "DNS" }
+          ]
+        },
+        {
+          type: "R",
+          results: [
+            { driver: "Senne", points: 25, status: "finished" },
+            { driver: "Niki", points: 15, status: "finished" },
+            { driver: "Brutus", points: 12, status: "finished" },
+            { driver: "Leeman", points: 18, status: "finished" },
+            { driver: "Ace", points: 10, status: "finished" },
+            { driver: "Toethem", points: 8, status: "finished" },
+            { driver: "Glennos", points: 6, status: "finished" },
+            { driver: "Emmer", points: 2, position: 9, status: "DNF" },
+            { driver: "Cageman", points: 4, status: "finished" },
+            { driver: "Elmo", points: 0, status: "DNS" },
+            { driver: "Sunlit", points: 0, status: "DNS" },
+            { driver: "Drippy", points: 0, status: "DNS" },
+            { driver: "Seán", points: 0, status: "DNS" },
+            { driver: "Hoover", points: 0, status: "DNS" },
+            { driver: "Hocus", points: 0, status: "DNS" },
+            { driver: "Psycho", points: 0, status: "DNS" }
+          ]
+        }
       ]
     },
     {
@@ -317,7 +357,27 @@ window.leagueData = {
       circuit: "Circuit de Spa-Francorchamps",
       country: "be",
       countryName: "Belgium",
-      events: [{ type: "R", placeholder: true, results: [] }]
+      events: [{
+        type: "R",
+        results: [
+          { driver: "Senne", points: 25, status: "finished" },
+          { driver: "Toethem", points: 18, status: "finished" },
+          { driver: "Elmo", points: 15, status: "finished" },
+          { driver: "Cageman", points: 12, status: "finished" },
+          { driver: "Glennos", points: 10, status: "finished" },
+          { driver: "Ace", points: 8, status: "finished" },
+          { driver: "Niki", points: 6, status: "finished" },
+          { driver: "Emmer", points: 4, status: "finished" },
+          { driver: "Brutus", points: 2, status: "finished" },
+          { driver: "Leeman", points: 1, status: "finished" },
+          { driver: "Hoover", points: 0, status: "finished" },
+          { driver: "Hocus", points: 0, status: "finished" },
+          { driver: "Sunlit", points: 0, status: "DNS" },
+          { driver: "Drippy", points: 0, status: "DNS" },
+          { driver: "Seán", points: 0, status: "DNS" },
+          { driver: "Psycho", points: 0, status: "DNS" }
+        ]
+      }]
     },
     {
       round: 13,
@@ -325,7 +385,27 @@ window.leagueData = {
       circuit: "Hungaroring",
       country: "hu",
       countryName: "Hungary",
-      events: [{ type: "R", placeholder: true, results: [] }]
+      events: [{
+        type: "R",
+        results: [
+          { driver: "Senne", points: 25, status: "finished" },
+          { driver: "Ace", points: 18, status: "finished" },
+          { driver: "Cageman", points: 15, status: "finished" },
+          { driver: "Toethem", points: 12, status: "finished" },
+          { driver: "Elmo", points: 10, status: "finished" },
+          { driver: "Seán", points: 8, status: "finished" },
+          { driver: "Niki", points: 6, status: "finished" },
+          { driver: "Brutus", points: 4, status: "finished" },
+          { driver: "Leeman", points: 2, position: 9, status: "DNF" },
+          { driver: "Glennos", points: 1, position: 10, status: "DNF" },
+          { driver: "Hocus", points: 0, position: 11, status: "DNF" },
+          { driver: "Sunlit", points: 0, status: "DNS" },
+          { driver: "Drippy", points: 0, status: "DNS" },
+          { driver: "Emmer", points: 0, status: "DNS" },
+          { driver: "Hoover", points: 0, status: "DNS" },
+          { driver: "Psycho", points: 0, status: "DNS" }
+        ]
+      }]
     },
     {
       round: 14,
